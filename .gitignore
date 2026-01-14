@@ -1,0 +1,5 @@
+venv/
+venv
+groq_rag_agent/
+groq_rag_agent
+.env

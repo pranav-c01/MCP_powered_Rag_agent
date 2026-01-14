@@ -1,0 +1,3 @@
+2026-01-14 00:05:04,042 - httpx - [_client.py:1025] - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-14 00:05:32,738 - httpx - [_client.py:1025] - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-14 00:05:38,475 - httpx - [_client.py:1025] - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
